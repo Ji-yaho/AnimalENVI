@@ -2,7 +2,7 @@
    메뉴나 연락처를 바꿀 때는 이 파일만 고치면 모든 페이지에 반영됩니다. */
 const LAB = {
   nameKo: "동물환경학연구실",
-  nameEn: "Animal Environment Laboratory",
+  nameEn: "Animal Environmental Laboratory",
   univ: "한경국립대학교",
   dept: "동물생명융합학부",                // [예시] 실제 학과명으로 수정
   address: "경기도 안성시 중앙로 327, 한경국립대학교 ○○관 ○○○호", // [예시]
