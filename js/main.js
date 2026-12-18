@@ -87,7 +87,8 @@ const MENU = [
       const pages = p.pages ? `, ${esc(p.pages)}` : "";
       const doi = p.doi ? ` <a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : "";
       const cited = p.cited ? ` <span class="cited">· 피인용 ${p.cited}</span>` : "";
-      return `${authors}${authors ? " " : ""}(${p.year ?? "-"}). <span class="title">${esc(p.title)}</span> ` +
+      const title = /[.?!]$/.test(p.title) ? p.title : p.title + ".";
+      return `${authors}${authors ? " " : ""}(${p.year ?? "-"}). <span class="title">${esc(title)}</span> ` +
              `<span class="venue">${esc(p.venue)}</span>${vol}${pages}.${doi}${cited}`;
     };
 
