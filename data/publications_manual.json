@@ -1,0 +1,11 @@
+{
+  "exclude_dois": [
+    "10.5392/jkca.2025.25.05.164"
+  ],
+  "exclude_titles": [],
+  "topic_overrides": {
+    "10.3390/ani16243948": "nutrition",
+    "10.11109/jaes.2022.24.2.063": "odor"
+  },
+  "extra": []
+}

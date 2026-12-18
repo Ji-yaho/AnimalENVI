@@ -174,7 +174,8 @@ table.list th { background: var(--green-100); color: var(--green-900); white-spa
 .pubs li { padding: 10px 0; }
 .pubs .title { font-weight: 600; }
 .pubs .venue { font-style: italic; color: var(--muted); }
-.pubs .me { text-decoration: underline; }
+.pubs .cited { color: var(--muted); font-size: .85rem; }
+.note { color: var(--muted); font-size: .9rem; margin: -12px 0 24px; }
 
 /* ----- People ----- */
 .pi {

@@ -12,56 +12,28 @@
   <div class="page-head">
     <div class="container">
       <h1>Publications</h1>
-      <p>논문 및 학술 발표</p>
+      <p>논문</p>
     </div>
   </div>
 
   <main class="container">
     <section class="block">
+      <!-- 이 페이지의 논문 목록은 매주 자동으로 갱신됩니다 (scripts/update_publications.py).
+           논문 제외·주제 수정·직접 추가는 data/publications_manual.json 에서 하세요. -->
       <div class="stats">
-        <div class="stat"><b id="pub-total">0</b><span>게재 논문 (자동 집계)</span></div>
-        <div class="stat"><b>00</b><span>[예시] 학술대회 발표</span></div>
-        <div class="stat"><b>00</b><span>[예시] 특허</span></div>
+        <div class="stat"><b id="pub-total">–</b><span>논문</span></div>
+        <div class="stat"><b id="pub-cites">–</b><span>총 피인용</span></div>
+        <div class="stat"><b id="pub-h">–</b><span>h-index</span></div>
       </div>
+      <p class="note">출처: <a href="https://orcid.org/0000-0002-5759-4108" target="_blank" rel="noopener">ORCID</a> · <a href="https://openalex.org/" target="_blank" rel="noopener">OpenAlex</a> (최근 갱신: <span id="pub-updated">–</span>). 굵은 글씨는 최용준 교수입니다.</p>
 
-      <!-- 주제 버튼의 data-topic 값과 각 논문 <li>의 data-topic 값이 같아야 필터가 동작합니다. 개수는 자동 계산됩니다. -->
-      <div class="filters">
-        <button class="active" data-topic="all">All</button>
-        <button data-topic="manure">분뇨 자원화</button>
-        <button data-topic="odor">악취·미세먼지</button>
-        <button data-topic="ghg">온실가스</button>
-        <button data-topic="welfare">축사환경·복지</button>
-        <button data-topic="smart">스마트축산</button>
-      </div>
-
-      <!-- 연도별 묶음 = pub-group 하나. 연구실 구성원 이름은 <b>로 강조 -->
-      <div class="pub-group">
-        <h2 class="pub-year">2026</h2>
-        <ol class="pubs" reversed>
-          <li data-topic="odor"><b>Hong G.D.</b>, Kim C.S. (2026). <span class="title">[예시] Reduction of ammonia emissions from pig houses using a biofilter system.</span> <span class="venue">Journal of Animal Environmental Science</span>, 00(0), 000–000. <a href="#">DOI</a></li>
-          <li data-topic="smart">Lee Y.H., <b>Hong G.D.</b> (2026). <span class="title">[예시] IoT-based real-time monitoring of indoor air quality in livestock buildings.</span> <span class="venue">Computers and Electronics in Agriculture</span>, 00, 000000. <a href="#">DOI</a></li>
-        </ol>
-      </div>
-
-      <div class="pub-group">
-        <h2 class="pub-year">2025</h2>
-        <ol class="pubs" reversed>
-          <li data-topic="ghg"><b>Kim C.S.</b>, Park M.J. (2025). <span class="title">[예시] Methane and nitrous oxide emissions during composting of livestock manure.</span> <span class="venue">Animals</span>, 00(0), 0000. <a href="#">DOI</a></li>
-          <li data-topic="welfare"><b>Park M.J.</b>, <b>Hong G.D.</b> (2025). <span class="title">[예시] Effects of heat stress on behavior and milk yield of dairy cows.</span> <span class="venue">Journal of Animal Science and Technology</span>, 00(0), 000–000. <a href="#">DOI</a></li>
-          <li data-topic="manure"><b>Hong G.D.</b> (2025). <span class="title">[예시] 가축분뇨 액비의 품질 특성과 농경지 이용 효과.</span> <span class="venue">한국축산시설환경학회지</span>, 00(0), 00–00. <a href="#">DOI</a></li>
-        </ol>
-      </div>
-
-      <div class="pub-group">
-        <h2 class="pub-year">2024</h2>
-        <ol class="pubs" reversed>
-          <li data-topic="odor"><b>Hong G.D.</b>, Choi S.Y. (2024). <span class="title">[예시] Characteristics of particulate matter in poultry houses.</span> <span class="venue">Atmosphere</span>, 00(0), 000. <a href="#">DOI</a></li>
-        </ol>
-      </div>
+      <div class="filters"></div>
+      <div id="pub-list"><p>논문 목록을 불러오는 중입니다…</p></div>
     </section>
   </main>
 
   <footer id="site-footer"></footer>
+  <script src="data/publications.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
