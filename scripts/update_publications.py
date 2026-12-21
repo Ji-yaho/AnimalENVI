@@ -177,6 +177,13 @@ def main():
         p["topic"] = p.get("topic") or overrides.get(p["doi"]) or classify(p["title"])
 
     pubs.sort(key=lambda p: (-(p["year"] or 0), p["title"]))
+
+    # 피인용수·h-index는 제외한 논문을 뺀, 홈페이지에 실린 논문만으로 계산
+    cites = sorted((p["cited"] or 0 for p in pubs), reverse=True)
+    stats = {
+        "citations": sum(cites),
+        "h_index": sum(1 for i, c in enumerate(cites, 1) if c >= i),
+    }
     data = {
         "updated": date.today().isoformat(),
         "stats": {**stats, "total": len(pubs)},

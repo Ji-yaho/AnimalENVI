@@ -2,7 +2,7 @@
 window.PUBLICATIONS = {
  "updated": "2026-12-21",
  "stats": {
-  "citations": 637,
+  "citations": 631,
   "h_index": 10,
   "total": 36
  },
