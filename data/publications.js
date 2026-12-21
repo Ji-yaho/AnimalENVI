@@ -1,10 +1,10 @@
 // 자동 생성 파일입니다. 직접 고치지 말고 data/publications_manual.json 을 수정하세요.
 window.PUBLICATIONS = {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "stats": {
-  "citations": 630,
+  "citations": 637,
   "h_index": 10,
-  "total": 37
+  "total": 36
  },
  "topics": [
   {
@@ -788,7 +788,7 @@ window.PUBLICATIONS = {
    "issue": "1",
    "pages": "87",
    "doi": "10.3390/ani12010087",
-   "cited": 16,
+   "cited": 17,
    "topic": "nutrition"
   },
   {
@@ -940,7 +940,7 @@ window.PUBLICATIONS = {
    "issue": "7",
    "pages": "7415–7425",
    "doi": "10.3168/jds.2020-19820",
-   "cited": 123,
+   "cited": 124,
    "topic": "nutrition"
   },
   {
@@ -1126,7 +1126,7 @@ window.PUBLICATIONS = {
    "issue": "10",
    "pages": "1654–1659",
    "doi": "10.5713/ajas.17.0921",
-   "cited": 57,
+   "cited": 59,
    "topic": "nutrition"
   },
   {
@@ -1246,48 +1246,7 @@ window.PUBLICATIONS = {
    "issue": "6",
    "pages": "862–870",
    "doi": "10.5713/ajas.2014.14015",
-   "cited": 97,
-   "topic": "nutrition"
-  },
-  {
-   "year": 2003,
-   "title": "Effects of Dietary Acidogenicity Values on Rumen Fermentation Characteristics and Nutrients Digestibility",
-   "authors": [
-    {
-     "name": "Yongjun Choi",
-     "me": true
-    },
-    {
-     "name": "Sang Soo Lee",
-     "me": false
-    },
-    {
-     "name": "Jaeyong Song",
-     "me": false
-    },
-    {
-     "name": "N. J. Choi",
-     "me": false
-    },
-    {
-     "name": "H. G. Sung",
-     "me": false
-    },
-    {
-     "name": "S. G. Yun",
-     "me": false
-    },
-    {
-     "name": "J. K. Ha",
-     "me": false
-    }
-   ],
-   "venue": "Asian-Australasian Journal of Animal Sciences",
-   "volume": "16",
-   "issue": "11",
-   "pages": "1625–1633",
-   "doi": "10.5713/ajas.2003.1625",
-   "cited": 6,
+   "cited": 100,
    "topic": "nutrition"
   }
  ]
