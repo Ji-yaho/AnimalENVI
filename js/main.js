@@ -8,6 +8,8 @@ const LAB = {
   address: "경기도 안성시 중앙로 327, 한경국립대학교 ○○관 ○○○호", // [예시]
   email: "lab@hknu.ac.kr",                // [예시]
   phone: "031-670-0000",                  // [예시]
+  scholar: "https://scholar.google.com/citations?user=_SyYJbUAAAAJ",
+  orcid: "https://orcid.org/0000-0002-5759-4108",
 };
 
 const MENU = [
@@ -57,7 +59,8 @@ const MENU = [
           </div>
           <div>
             Email: <a href="mailto:${LAB.email}">${LAB.email}</a><br>
-            Tel: ${LAB.phone}
+            Tel: ${LAB.phone}<br><br>
+            <a href="${LAB.scholar}" target="_blank" rel="noopener">Google Scholar</a> · <a href="${LAB.orcid}" target="_blank" rel="noopener">ORCID</a>
           </div>
           <div>
             <a href="publications.html">Publications</a><br>
