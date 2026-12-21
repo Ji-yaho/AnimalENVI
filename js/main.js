@@ -31,7 +31,8 @@ const MENU = [
     header.innerHTML = `
       <div class="container">
         <a class="brand" href="index.html">
-          <img src="images/logo.png" alt="${LAB.univ} ${LAB.nameKo} ${LAB.nameEn}">
+          <strong>${LAB.nameKo}</strong>
+          <span>${LAB.nameEn} · ${LAB.univ}</span>
         </a>
         <button class="nav-toggle" aria-label="메뉴 열기">☰</button>
         <nav class="nav">
