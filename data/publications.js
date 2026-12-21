@@ -2,9 +2,9 @@
 window.PUBLICATIONS = {
  "updated": "2026-12-21",
  "stats": {
-  "citations": 631,
-  "h_index": 10,
-  "total": 36
+  "citations": 487,
+  "h_index": 9,
+  "total": 34
  },
  "topics": [
   {
@@ -484,47 +484,6 @@ window.PUBLICATIONS = {
   },
   {
    "year": 2023,
-   "title": "Apoptosis-Inducing Effects of Short-Chain Fatty Acids-Rich Fermented Pistachio Milk in Human Colon Carcinoma Cells",
-   "authors": [
-    {
-     "name": "Su-Jin Lim",
-     "me": false
-    },
-    {
-     "name": "Hyuk-Cheol Kwon",
-     "me": false
-    },
-    {
-     "name": "Dong‐Min Shin",
-     "me": false
-    },
-    {
-     "name": "Yongjun Choi",
-     "me": true
-    },
-    {
-     "name": "Seo-Gu Han",
-     "me": false
-    },
-    {
-     "name": "Yea‐Ji Kim",
-     "me": false
-    },
-    {
-     "name": "Sung Gu Han",
-     "me": false
-    }
-   ],
-   "venue": "Foods",
-   "volume": "12",
-   "issue": "1",
-   "pages": "189",
-   "doi": "10.3390/foods12010189",
-   "cited": 20,
-   "topic": "other"
-  },
-  {
-   "year": 2023,
    "title": "Identification of Individual Hanwoo Cattle by Muzzle Pattern Images through Deep Learning",
    "authors": [
     {
@@ -901,47 +860,6 @@ window.PUBLICATIONS = {
    "doi": "10.11109/jaes.2021.23.3.117",
    "cited": 1,
    "topic": "odor"
-  },
-  {
-   "year": 2021,
-   "title": "Quality characteristics of yogurts fermented with short-chain fatty acid-producing probiotics and their effects on mucin production and probiotic adhesion onto human colon epithelial cells",
-   "authors": [
-    {
-     "name": "You Hyun Chang",
-     "me": false
-    },
-    {
-     "name": "Chang Hee Jeong",
-     "me": false
-    },
-    {
-     "name": "Wei Nee Cheng",
-     "me": false
-    },
-    {
-     "name": "Yongjun Choi",
-     "me": true
-    },
-    {
-     "name": "Dong‐Min Shin",
-     "me": false
-    },
-    {
-     "name": "S. Lee",
-     "me": false
-    },
-    {
-     "name": "Sung Gu Han",
-     "me": false
-    }
-   ],
-   "venue": "Journal of Dairy Science",
-   "volume": "104",
-   "issue": "7",
-   "pages": "7415–7425",
-   "doi": "10.3168/jds.2020-19820",
-   "cited": 124,
-   "topic": "nutrition"
   },
   {
    "year": 2020,
